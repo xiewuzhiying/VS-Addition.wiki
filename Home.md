@@ -4,4 +4,4 @@ Welcome to the VS Addition wiki!
 
 Feature list
 
-ComputerCraft integration
+[ComputerCraft integration](https://github.com/xiewuzhiying/VS-Addition/wiki/ComputerCraft-integration)
