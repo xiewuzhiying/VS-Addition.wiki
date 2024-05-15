@@ -28,7 +28,7 @@ Returns whether the cannon was successfully disassembled.
 
 ------
 
-##### fire()
+##### fire
 
 `fire()`
 
