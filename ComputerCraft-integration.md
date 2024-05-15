@@ -1,11 +1,5 @@
 # ComputerCraft integration
 
-[CannonMountPeripheral](#CannonMountPeripheral)
-
-[FlapBearingPeripheral](#CannonMountPeripheral)
-
-[ShipHelmPeripheral](ShipHelmPeripheral)
-
 ## Peripherals
 
 ### CannonMountPeripheral
@@ -22,6 +16,8 @@ Assemble blocks into contraption.
 
 Returns whether the cannon was successfully assembled.
 
+------
+
 ##### disassemble
 
 `disassemble() -> boolean`
@@ -30,17 +26,23 @@ Disassemble contraption into blocks.
 
 Returns whether the cannon was successfully disassembled.
 
+------
+
 ##### fire()
 
 `fire()`
 
 Make the cannon contraption fire.
 
+------
+
 ##### isRunning
 
 `isRunning() -> boolean`
 
 Returns whether the cannon is running(assembled).
+
+------
 
 ##### getPitchOffset
 
@@ -50,6 +52,8 @@ Returns the cannon's pitch angle after partial ticks.
 
 If the arg is nil, 0 will be passed into the function.
 
+------
+
 ##### getYawOffset
 
 `getYawOffset(number partialTicks) -> number`
@@ -58,6 +62,8 @@ Returns the cannon's yaw angle after partial ticks.
 
 If the arg is nil, 0 will be passed into the function.
 
+------
+
 ##### getMaxDepress
 
 `getMaxDepress() -> number`
@@ -65,6 +71,8 @@ If the arg is nil, 0 will be passed into the function.
 Returns the cannon's max depression angle.
 
 Tips: If you customize the depression angle with datapack (e.g. with cbcmf installed), it cannot return the actual maximum depression angle. Maybe it will be fixed in a future version.
+
+------
 
 ##### getMaxElevate
 
@@ -86,6 +94,8 @@ You can enable this in config file.
 
 Set the cannon's pitch angle.
 
+------
+
 ##### setYaw
 
 `setYaw（number angle） `
@@ -105,6 +115,8 @@ The peripheral type is `clockwork_flap_bearing`.
 Assemble blocks into contraption.
 
 Returns whether the cannon was successfully assembled.
+
+------
 
 ##### disassemble
 
@@ -138,17 +150,23 @@ The peripheral type is `eureka_ship_helm`.
 
 Assemble the blocks into a ship.
 
+------
+
 ##### disassemble
 
 `assemble()`
 
 Disassemble the ship into blocks.
 
+------
+
 ##### align
 
 `align()`
 
 Align the ship.
+
+------
 
 ##### move
 
@@ -168,11 +186,15 @@ ship_helm.move(0, 0, 0) -- stop
 ship_helm.move(1, -1, 1) -- You can use all of them.(like this is turn left, down, and forward)
 ```
 
+------
+
 ##### getBalloonAmount
 
 `getBalloonAmount() -> number`
 
 Returns the number of (eureka) balloons on the ship.
+
+------
 
 ##### getAnchorAmount
 
@@ -180,17 +202,23 @@ Returns the number of (eureka) balloons on the ship.
 
 Returns the number of (eureka) anchors on the ship.
 
+------
+
 ##### getActiveAnchorAmount
 
 `getActiveAnchorAmount() -> number`
 
 Returns the number of active (eureka) anchors on the ship.
 
+------
+
 ##### areAnchorsActive
 
 `areAnchorsActive() -> boolean`
 
-Returns whether `getActiveAnchorAmount()` > 0 .
+Returns `getActiveAnchorAmount() > 0` .
+
+------
 
 ##### getShipHelmAmount
 
