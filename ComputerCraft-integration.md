@@ -82,6 +82,8 @@ Returns the cannon's max elevation angle.
 
 Tips: If you customize the elevation angle with datapack (e.g. with cbcmf installed), it cannot return the actual maximum elevation angle. Maybe it will be fixed in a future version.
 
+------
+
 #### CheatCannonMountPperipheral
 
 Most of them are the same as the CannonMountPeripheral, but there are two more cheating functions.
@@ -101,6 +103,8 @@ Set the cannon's pitch angle.
 `setYaw（number angle） `
 
 Set the cannon's yaw angle.
+
+------
 
 ### FlapBearingPeripheral
 
@@ -126,6 +130,8 @@ Disassemble contraption into blocks.
 
 Returns whether the cannon was successfully disassembled.
 
+------
+
 #### CheatFlapBearingPeripheral
 
 Most of them are the same as the FlapBearingPeripheral, but there is a cheating functions.
@@ -137,6 +143,8 @@ You can enable this in config file.
 `setAngle（number angle） `
 
 Set the flap bearing's angle.
+
+------
 
 ### ShipHelmPeripheral
 
