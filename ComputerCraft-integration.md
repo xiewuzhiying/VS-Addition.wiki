@@ -118,7 +118,7 @@ The peripheral type is `clockwork_flap_bearing`.
 
 Assemble blocks into contraption.
 
-Returns whether the cannon was successfully assembled.
+Returns whether the flap bearing was successfully assembled.
 
 ------
 
@@ -128,7 +128,7 @@ Returns whether the cannon was successfully assembled.
 
 Disassemble contraption into blocks.
 
-Returns whether the cannon was successfully disassembled.
+Returns whether the flap bearing was successfully disassembled.
 
 ------
 
