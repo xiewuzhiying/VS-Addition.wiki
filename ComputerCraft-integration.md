@@ -162,7 +162,7 @@ Assemble the blocks into a ship.
 
 ##### disassemble
 
-`assemble()`
+`disassemble()`
 
 Disassemble the ship into blocks.
 
