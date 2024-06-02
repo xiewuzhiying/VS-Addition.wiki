@@ -44,23 +44,19 @@ Returns whether the cannon is running(assembled).
 
 ------
 
-##### getPitchOffset
+##### getPitch
 
-`getPitchOffset(number partialTicks) -> number`
+`getPitch() -> number`
 
-Returns the cannon's pitch angle after partial ticks.
-
-If the arg is nil, 0 will be passed into the function.
+Returns the cannon's pitch angle.
 
 ------
 
-##### getYawOffset
+##### getYawO
 
-`getYawOffset(number partialTicks) -> number`
+`getYawOffset() -> number`
 
-Returns the cannon's yaw angle after partial ticks.
-
-If the arg is nil, 0 will be passed into the function.
+Returns the cannon's yaw angle.
 
 ------
 
