@@ -1,14 +1,12 @@
-# ComputerCraft integration
+# Peripherals
 
-## Peripherals
-
-### CannonMountPeripheral
+## CannonMountPeripheral
 
 The peripheral of Create Big Cannons' cannon mount.
 
 The peripheral type is `cbc_cannon_mount`.
 
-##### assemble
+#### assemble
 
 `assemble() -> boolean` 
 
@@ -18,7 +16,7 @@ Returns whether the cannon was successfully assembled.
 
 ------
 
-##### disassemble
+#### disassemble
 
 `disassemble() -> boolean`
 
@@ -28,7 +26,7 @@ Returns whether the cannon was successfully disassembled.
 
 ------
 
-##### fire
+#### fire
 
 `fire()`
 
@@ -36,7 +34,7 @@ Make the cannon contraption fire.
 
 ------
 
-##### isRunning
+#### isRunning
 
 `isRunning() -> boolean`
 
@@ -44,7 +42,7 @@ Returns whether the cannon is running(assembled).
 
 ------
 
-##### getPitch
+#### getPitch
 
 `getPitch() -> number`
 
@@ -52,7 +50,7 @@ Returns the cannon's pitch angle.
 
 ------
 
-##### getYaw
+#### getYaw
 
 `getYaw() -> number`
 
@@ -60,7 +58,7 @@ Returns the cannon's yaw angle.
 
 ------
 
-##### getMaxDepress
+#### getMaxDepress
 
 `getMaxDepress() -> number`
 
@@ -70,7 +68,7 @@ Tips: If you customize the depression angle with datapack (e.g. with cbcmf insta
 
 ------
 
-##### getMaxElevate
+#### getMaxElevate
 
 `getMaxElevate() -> number`
 
@@ -80,13 +78,13 @@ Tips: If you customize the elevation angle with datapack (e.g. with cbcmf instal
 
 ------
 
-#### CheatCannonMountPperipheral
+### CheatCannonMountPperipheral
 
 Most of them are the same as the CannonMountPeripheral, but there are two more cheating functions.
 
 You can enable this in config file.
 
-##### setPitch
+#### setPitch
 
 `setPitch（number angle） `
 
@@ -94,7 +92,7 @@ Set the cannon's pitch angle.
 
 ------
 
-##### setYaw
+#### setYaw
 
 `setYaw（number angle） `
 
@@ -102,13 +100,13 @@ Set the cannon's yaw angle.
 
 ------
 
-### FlapBearingPeripheral
+## FlapBearingPeripheral
 
 The peripheral of ValkyrienSkies Clockwork's flap bearing.
 
 The peripheral type is `clockwork_flap_bearing`.
 
-##### assemble
+#### assemble
 
 `assemble() -> boolean` 
 
@@ -118,7 +116,7 @@ Returns whether the flap bearing was successfully assembled.
 
 ------
 
-##### disassemble
+#### disassemble
 
 `disassemble() -> boolean`
 
@@ -128,13 +126,13 @@ Returns whether the flap bearing was successfully disassembled.
 
 ------
 
-#### CheatFlapBearingPeripheral
+### CheatFlapBearingPeripheral
 
 Most of them are the same as the FlapBearingPeripheral, but there is a cheating functions.
 
 You can enable this in config file.
 
-##### setAngle
+#### setAngle
 
 `setAngle（number angle） `
 
@@ -142,13 +140,13 @@ Set the flap bearing's angle.
 
 ------
 
-### ShipHelmPeripheral
+## ShipHelmPeripheral
 
 The peripheral of ValkyrienSkies Eureka's ship helm.
 
 The peripheral type is `eureka_ship_helm`.
 
-##### assemble
+#### assemble
 
 `assemble()`
 
@@ -156,7 +154,7 @@ Assemble the blocks into a ship.
 
 ------
 
-##### disassemble
+#### disassemble
 
 `disassemble()`
 
@@ -164,7 +162,7 @@ Disassemble the ship into blocks.
 
 ------
 
-##### align
+#### align
 
 `align()`
 
@@ -172,7 +170,7 @@ Align the ship.
 
 ------
 
-##### move
+#### move
 
 `move(number x, number y, number z)`
 
@@ -192,7 +190,7 @@ ship_helm.move(1, -1, 1) -- You can use all of them.(like this is turn left, dow
 
 ------
 
-##### getBalloonAmount
+#### getBalloonAmount
 
 `getBalloonAmount() -> number`
 
@@ -200,7 +198,7 @@ Returns the number of (eureka) balloons on the ship.
 
 ------
 
-##### getAnchorAmount
+#### getAnchorAmount
 
 `getAnchorAmount() -> number`
 
@@ -208,7 +206,7 @@ Returns the number of (eureka) anchors on the ship.
 
 ------
 
-##### getActiveAnchorAmount
+#### getActiveAnchorAmount
 
 `getActiveAnchorAmount() -> number`
 
@@ -216,7 +214,7 @@ Returns the number of active (eureka) anchors on the ship.
 
 ------
 
-##### areAnchorsActive
+#### areAnchorsActive
 
 `areAnchorsActive() -> boolean`
 
@@ -224,7 +222,7 @@ Returns `getActiveAnchorAmount() > 0` .
 
 ------
 
-##### getShipHelmAmount
+#### getShipHelmAmount
 
 `getShipHelmAmount() -> number`
 
