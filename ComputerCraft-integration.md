@@ -52,9 +52,9 @@ Returns the cannon's pitch angle.
 
 ------
 
-##### getYawO
+##### getYaw
 
-`getYawOffset() -> number`
+`getYaw() -> number`
 
 Returns the cannon's yaw angle.
 
